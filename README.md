@@ -10,7 +10,6 @@ Instead of making the S3 bucket public, I configured CloudFront with Origin Acce
 - Amazon CloudFront serves the content globally
 - Origin Access Control (OAC) allows CloudFront to read from the private S3 bucket
 - S3 bucket policy restricts direct public access
-<img width="1024" height="1536" alt="architecture-diagram" src="https://github.com/user-attachments/assets/1a01cccf-0a54-4f55-bc2b-34be0159e9fb" />
 
 ## AWS Services Used
 - Amazon S3
